@@ -1,0 +1,18 @@
+curl -X POST http://localhost:8080/query \
+-H "Content-Type: application/json" \
+-H "X-User-ID: 1" \
+-d '{"query":"{ books { id title author } }"}'
+
+
+// sample query 
+query {
+  books {
+    id
+    title
+    author
+  }
+}
+
+// sample id{
+  "X-User-ID": "1"
+}
