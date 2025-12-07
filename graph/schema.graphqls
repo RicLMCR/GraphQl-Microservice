@@ -1,0 +1,20 @@
+type Book {
+    id: ID!
+    title: String!
+    author: String!
+    ownerId: ID!
+}
+
+type User {
+    id: ID!
+    name: String!
+}
+
+type Query {
+    books: [Book!]!
+    book(id: ID!): Book
+}
+
+type Mutation {
+    shareBook(bookId: ID!, toUserId: ID!): Boolean!
+}
